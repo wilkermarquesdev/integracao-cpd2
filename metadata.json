@@ -1,0 +1,6 @@
+{
+  "name": "Integração CPD 2.0 — Grupo Evoluções",
+  "description": "Apresentação interativa para TV sobre Segurança da Informação, Políticas de TI e Suporte CPD do Grupo Evoluções.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
